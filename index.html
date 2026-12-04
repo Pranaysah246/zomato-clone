@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Zomato landing page</title>
+</head>
+<body>
+  <section class="relative min-h-[500px] overflow-hidden text-white pb-12">
+    <!-- Background Image -->
+    <img
+      src="Images/heroSectionBackground.png"
+      alt=""
+      class="absolute inset-0 h-full w-full object-cover"
+    >
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <nav class="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+      <a href="#" class="text-base">Get the App</a>
+      <div class="flex items-center gap-8 text-base">
+        <a href="#">Investor Relations</a>
+        <a href="#">Add Restaurants</a>
+        <a href="#">Login</a>
+        <a href="#">Sign Up</a>
+      </div>
+    </nav>
+
+    <div class="relative z-10 mx-auto flex max-w-4xl flex-col items-center justify-center px-6 text-center mt-8">
+      <img
+        src="Images/heroSectionLogo.png"
+        alt="Zomato"
+        class="mb-6 w-64 max-w-full"
+      >
+      <h1 class="text-3xl font-medium md:text-5xl">
+        Discover the best food and drinks in Pune
+      </h1>
+
+      <div class="mt-8 flex w-full max-w-[720px] items-center gap-2.5 rounded-xl bg-white p-2.5 text-gray-800 shadow-md">
+        <select class="w-[120px] sm:w-[170px] border-r border-gray-300 py-1 px-2 text-sm text-gray-600 outline-none sm:text-base">
+          <option value="pune">Pune</option>
+          <option value="mumbai">Mumbai</option>
+          <option value="delhi">Delhi</option>
+        </select>
+        <input
+          class="flex-1 min-w-0 py-1 px-2 text-sm text-gray-800 placeholder-gray-400 outline-none sm:text-base"
+          type="text"
+          placeholder="Search for restaurant, cuisine or a dish"
+        >
+      </div>
+    </div>
+  </section>
+</body>
+</html>
